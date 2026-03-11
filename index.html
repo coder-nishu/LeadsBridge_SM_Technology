@@ -1,11 +1,711 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link rel="stylesheet" href="CSS/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap"
+      rel="stylesheet"
+    />
+    <title>LeadsBridge</title>
+  </head>
+  <body>
+    <nav>
+      <div class="navbar flex justify-between items-center px-4 sm:px-10 py-4">
+        <div class="flex-1">
+          <a class="btn btn-ghost text-lg sm:text-xl"
+            ><img
+              class="w-6 h-6 sm:w-8 sm:h-8"
+              src="assets/logo.png"
+              alt="LeadsBridge Logo"
+          /></a>
+        </div>
+        <div class="flex-none">
+          <div class="nav-list flex gap-2 sm:gap-4 items-center">
+            <p class="font-bold text-[#ffa500] text-sm sm:text-base">
+              <a href="">Services</a>
+            </p>
+            <p class="text-[#4F4D4D] text-sm sm:text-base hidden sm:block">
+              <a href="">About</a>
+            </p>
+            <p class="text-[#4F4D4D] text-sm sm:text-base hidden md:block">
+              <a href="">Contact</a>
+            </p>
+            <button
+              class="btn bg-[#ffa500] rounded-full text-white border-b-3 border-t-0 border-black text-xs sm:text-sm md:text-base px-3 sm:px-4 py-1 sm:py-2"
+            >
+              <span class="hidden sm:inline">Book a free consultation</span>
+              <span class="sm:hidden">Book</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <section class="hero-banner">
+      <div class="hero hero-bg bg-base-200 p-2 lg:py-20">
+        <div class="hero-content text-center px-4">
+          <div
+            class="max-w-xs sm:max-w-md md:max-w-2xl flex flex-col items-center gap-4 sm:gap-6"
+          >
+            <div
+              class="flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-2"
+            >
+              <img
+                src="https://www.vectorlogo.zone/logos/amazon/amazon-tile.svg"
+                alt=""
+                width="30px"
+              />
+              <p class="text-sm sm:text-base">
+                Your Full-Service <span class="text-[#ffa500]">Amazon Partner</span>
+              </p>
+            </div>
+            <div>
+              <h1
+                class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold leading-tight"
+              >
+                Turn Your Amazon Struggles into Success — Save Time,<br
+                  class="hidden sm:block"
+                />
+                <span class="text-[#ffa500]">Maximize Profits!</span>
+              </h1>
+            </div>
+            <button
+              class="btn bg-[#ffa500] text-white border-b-3 border-t-0 border-black rounded-full text-sm sm:text-base px-4 sm:px-6 py-2 sm:py-3"
+            >
+              <span class="hidden sm:inline">Book a Free Consultation</span>
+              <span class="sm:hidden">Book a Free Consultation</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="market-stats p-2 lg:p-30">
+      <div
+        class="flex flex-col items-center gap-4 sm:gap-6 text-center"
+      >
+        <h4 class="text-2xl font-semibold">
+          Amazon Market Statistics Worldwide 2024
+        </h4>
+        <div class="stat-cards flex gap-2">
+          <div class="border-[1px] border-[#ECECEC] rounded-lg p-6">
+            <h5 class="text-4xl font-bold">600 Million</h5>
+            <p class="text-sm text-[#4F4D4D] pt-4">
+              Amazon Offers Over Products
+            </p>
+          </div>
+          <div class="border-[1px] border-[#ECECEC] rounded-lg p-6">
+            <h5 class="text-4xl font-bold">$638.0 billion</h5>
+            <p class="text-sm text-[#4F4D4D] pt-4">
+              Amazon Global Net Sales Revenue
+            </p>
+          </div>
+          <div class="border-[1px] border-[#ECECEC] rounded-lg p-6">
+            <h5 class="text-4xl font-bold">11.95 Million</h5>
+            <p class="text-sm text-[#4F4D4D] pt-4">
+              Amazon Handles Orders Daily.
+            </p>
+          </div>
+          <div class="border-[1px] border-[#ECECEC] rounded-lg p-6">
+            <h5 class="text-4xl font-bold">$1.6 billion</h5>
+            <p class="text-sm text-[#4F4D4D] pt-4">
+              Amazon Average Daily Sales Revenue
+            </p>
+          </div>
+        </div>
+        <div
+          class="amazon-story flex flex-col items-center gap-10 text-center px:10 lg:px-40  py-8"
+        >
+          <div class="flex items-center gap-2">
+            <img
+              src="https://www.vectorlogo.zone/logos/amazon/amazon-tile.svg"
+              alt=""
+              width="30px"
+            />
+            <p>Our <span class="text-[#ffa500]">Story</span></p>
+          </div>
+          <div>
+            <h2 class="text-xl md:text-2xl lg:text-4xl font-bold pb-4">
+              Struggling With Amazon Sales? Let’s Scale Your Business —
+              <span class="text-[#ffa500]">Faster, Smarter,</span> &
+              Stress-Free!
+            </h2>
+            <p class="text-lg text-[#4F4D4D]">
+              Amazon is complex, but success doesn’t have to be. At
+              <span class="text-[#ffa500]">FINTRIXX</span>, we help sellers
+              increase sales, optimize ads, rank higher, and expand into new
+              markets —without wasting time or money. 🎯 Let’s turn your
+              struggles into scalable success!
+            </p>
+          </div>
+          <button
+            class="btn bg-[#ffa500] text-white border-b-3 border-t-0 border-black rounded-full text-sm sm:text-base px-4 sm:px-6 py-3 sm:py-3"
+          >
+            Book a Free Strategy Call
+          </button>
+        </div>
+      </div>
+    </section>
+    <!-- Why choose fintrix -->
+    <section class="black-choose-fintrix bg-[#151515] lg:p-20">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-2 lg:gap-10">
+        <div
+          class="flex flex-1 flex-col justify-center items-center gap-4 sm:gap-6 text-center px-4 py-8"
+        >
+          <div class="flex items-center gap-2">
+            <img
+              src="https://www.vectorlogo.zone/logos/amazon/amazon-tile.svg"
+              alt=""
+              width="30px"
+            />
+            <p class="text-white">Why <span class="text-[#ffa500]">Choose Us</span></p>
+          </div>
+          <h2 class="text-xl md:text-2xl lg:text-4xl font-bold pb-4 text-white">
+            Why Choose <span class="text-[#ffa500]">FINTRIXX?</span>
+          </h2>
+          <p class="text-lg text-[#e7e7e7]">
+            Amazon is tough—we make it easy. At FINTRIXX, we help sellers rank
+            higher, scale faster, & sell smarter. We analyze trends, optimize
+            ads, manage inventory, & protect your account so you can focus on
+            your business. 🚀 No more guesswork. No more wasted money. Just real
+            results.
+          </p>
+          <button
+            class="btn bg-[#ffa500] text-white border-b-3 border-t-0 border-black rounded-full text-sm sm:text-base px-4 sm:px-6 py-2 sm:py-3"
+          >
+            Book a Free Strategy Call
+          </button>
+        </div>
+        <div class="react-pic flex-1">
+          <img src="assets/react-sections.jpg" alt="" />
+        </div>
+      </div>
+    </section>
+    <!-- Scale & Sell -->
+    <section class="scale-sell p-2 lg:py-20">
+      <div class="flex justify-center">
+        <div
+          class="amazon-story 740740px] h-[242px] flex flex-col justify-center items-center gap-4 sm:gap-6 text-center px-4 py-8"
+        >
+          <div class="flex items-center gap-2">
+            <img
+              src="https://www.vectorlogo.zone/logos/amazon/amazon-tile.svg"
+              alt=""
+              width="30px"
+            />
+            <p>Our <span class="text-[#ffa500]">Services</span></p>
+          </div>
+          <div>
+            <h2 class="text-xl md:text-2xl lg:text-4xl font-bold pb-4">
+              Scale Smarter,
+              <span class="text-[#ffa500]">Sell Faster</span>
+            </h2>
+            <p class="text-lg text-[#4F4D4D]">
+              We handle everything Amazon so you can focus on growing.
+            </p>
+          </div>
+        </div>
+      </div>
+      <!-- Grid card -->
+      <div
+        class="grid-card grid grid-cols-1 md:grid-cols-2 gap-10 px-6 lg:px-20"
+      >
+        <div class="border-2 border-[#ECECEC] w-auto rounded-xl p-6">
+          <div class="flex justify-between">
+            <div>
+              <h3 class="text-lg text-[#ffa500] pb-3">
+                Amazon Growth & Advertising
+              </h3>
+              <img src="assets/tally-1.png" alt="" />
+            </div>
+            <img class="w-10 h-10" src="assets/rocket.png" alt="" />
+          </div>
+          <div>
+            <div class="flex items-center gap-2 pt-4">
+              <img src="assets/check-circle.png" alt="" />
+              <h5 class="">
+                Bid & Budget Optimization – Higher ROI, lower ACOS.
+              </h5>
+            </div>
+            <div class="flex items-center gap-2 pt-4">
+              <img class="w-5 h-5" src="assets/check-circle.png" alt="" />
+              <h5>Monthly PPC Strategy – Tailored for long-term growth.</h5>
+            </div>
+          </div>
+        </div>
+        <div class="border-2 border-[#ECECEC] w-auto rounded-xl p-6">
+          <div class="flex justify-between">
+            <div>
+              <h3 class="text-lg text-[#ffa500] pb-3">SEO & Product Ranking</h3>
+              <img src="assets/tally-1.png" alt="" />
+            </div>
+            <img class="w-10 h-10" src="assets/rocket.png" alt="" />
+          </div>
+          <div>
+            <div class="flex items-center gap-2 pt-4">
+              <img src="assets/check-circle.png" alt="" />
+              <h5 class="">
+                Organic & Sponsored Ranking – More visibility, more sales
+              </h5>
+            </div>
+            <div class="flex items-center gap-2 pt-4">
+              <img src="assets/check-circle.png" alt="" />
+              <h5>
+                Keyword & Competitor Analysis – Stay ahead of the competition.
+              </h5>
+            </div>
+          </div>
+        </div>
+        <div class="border-2 border-[#ECECEC] w-auto rounded-xl p-6">
+          <div class="flex justify-between">
+            <div>
+              <h3 class="text-lg text-[#ffa500] pb-3">
+                Inventory & Account Management
+              </h3>
+              <img src="assets/tally-1.png" alt="" />
+            </div>
+            <img class="w-10 h-10" src="assets/rocket.png" alt="" />
+          </div>
+          <div>
+            <div class="flex items-center gap-2 pt-4">
+              <img src="assets/check-circle.png" alt="" />
+              <h5 class="">
+                Inventory Forecasting & Restocking – No stockouts, no
+                overstocking.
+              </h5>
+            </div>
+            <div class="flex items-center gap-2 pt-4">
+              <img src="assets/check-circle.png" alt="" />
+              <h5>
+                Amazon Account Health & Compliance – Avoid suspensions &
+                violations.
+              </h5>
+            </div>
+          </div>
+        </div>
+        <div class="border-2 border-[#ECECEC] w-auto rounded-xl p-6">
+          <div class="flex justify-between">
+            <div>
+              <h3 class="text-lg text-[#ffa500] pb-3">Scaling & Expansion</h3>
+              <img src="assets/tally-1.png" alt="" />
+            </div>
+            <img class="w-10 h-10" src="assets/rocket.png" alt="" />
+          </div>
+          <div>
+            <div class="flex items-center gap-2 pt-4">
+              <img src="assets/check-circle.png" alt="" />
+              <h5 class="">
+                Launching New Products – Market research-backed success.
+              </h5>
+            </div>
+            <div class="flex items-center gap-2 pt-4">
+              <img src="assets/check-circle.png" alt="" />
+              <h5>International Expansion – Sell beyond borders with ease.</h5>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- approach section -->
+    <section class="bg-[#151515] lg:p-20">
+      <div class="grid grid-cols-1 p-2 gap-5 lg:gap-20 lg:grid-cols-2 items-center">
+        <img src="assets/approach.jpg" alt="" />
+        <div class="flex flex-col gap-10">
+          <h1 class="text-5xl text-white">
+            Our <span class="text-[#ffa500]">Approach</span>
+          </h1>
+          <div>
+            <div class="flex gap-4 border-l-2 border-[#ECECEC33] pl-4 mb-2">
+              <img src="assets/goal.png" alt="" />
+              <h3 class="text-xl text-white">Mission</h3>
+            </div>
+            <div class="border-b-2 border-[#ECECEC33] w-96"></div>
+          </div>
+
+          <div class="border-l-2 border-[#ffa500] pl-4">
+            <div class="flex gap-4 pb-10">
+              <img src="assets/goal.png" alt="" />
+              <h3 class="text-xl text-white">Vision</h3>
+            </div>
+            <p class="text-white pb-10">
+              Founded in 1983, SecureWealth was created to address the
+              challenges of traditional banking—long queues, complicated
+              processes, and limited access. We started with a vision to make
+              banking simple, accessible, and convenient for everyone. Today, we
+              proudly serve 7+ million users, helping them manage their finances
+              with ease.
+            </p>
+            <button
+              class="bg-[#ffa500] text-black px-6 py-3 rounded-lg font-bold hover:bg-[#ff8c00]"
+            >
+              Book a Free Strategy Call
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Harse Realitty -->
+
+    <section class="scale-sell p-2 lg:py-20">
+      <div class="flex justify-center">
+        <div
+          class="amazon-story flex flex-col justify-center items-center gap-4 sm:gap-6 text-center px-4 py-8"
+        >
+          <div class="flex items-center gap-2">
+            <img
+              src="https://www.vectorlogo.zone/logos/amazon/amazon-tile.svg"
+              alt=""
+              width="30px"
+            />
+            <p>Growth <span class="text-[#ffa500]">Business</span></p>
+          </div>
+          <div>
+            <h2 class="text-xl md:text-2xl lg:text-4xl font-bold pb-4">
+              The Harsh Reality of Selling on
+              <span class="text-[#ffa500]">Amazon</span>
+            </h2>
+            <p class="text-lg text-[#4F4D4D]">
+              Selling on Amazon is tough. Do these struggles sound familiar?
+              Without the right strategy, you’re losing money, time, and
+              opportunities.
+            </p>
+          </div>
+        </div>
+      </div>
+      <!-- Grid card -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-2 p-2 lg:p-12">
+        <div class="border-2 border-[#ECECEC] lg:max-w-96 rounded-xl p-6">
+          <div class="flex flex-col">
+            <div>
+              <h3 class="text-lg text-[#ffa500] pb-3">Lost in Competition?</h3>
+              <img src="assets/tally-1.png" alt="" />
+            </div>
+            <div class="text-center">
+              <h5 class="text-lg text-[#4F4D4D]">
+                10M+ sellers & 350M+ product how do you stand out?
+              </h5>
+            </div>
+          </div>
+        </div>
+        <div class="border-2 border-[#ECECEC] lg:max-w-96 rounded-xl p-6">
+          <div class="flex flex-col">
+            <div>
+              <h3 class="text-lg text-[#ffa500] pb-3">Burning Cash on Ads?</h3>
+              <img src="assets/tally-1.png" alt="" />
+            </div>
+            <div class="text-center">
+              <h5 class="text-lg text-[#4F4D4D]">
+                PPC feels like a money pit with no returns.
+              </h5>
+            </div>
+          </div>
+        </div>
+        <div class="border-2 border-[#ECECEC] lg:max-w-96 rounded-xl p-6">
+          <div class="flex flex-col">
+            <div>
+              <h3 class="text-lg text-[#ffa500] pb-3">Low Rankings?</h3>
+              <img src="assets/tally-1.png" alt="" />
+            </div>
+            <div class="text-center">
+              <h5 class="text-lg text-[#4F4D4D]">
+                Amazon’s complex algorithms keep changing.
+              </h5>
+            </div>
+          </div>
+        </div>
+        <div class="border-2 border-[#ECECEC] lg:max-w-96 rounded-xl p-6">
+          <div class="flex flex-col">
+            <div>
+              <h3 class="text-lg text-[#ffa500] pb-3">Inventory Headaches?</h3>
+              <img src="assets/tally-1.png" alt="" />
+            </div>
+            <div class="text-center">
+              <h5 class="text-lg text-[#4F4D4D]">
+                Stockouts, overstocking, at the wrong time?
+              </h5>
+            </div>
+          </div>
+        </div>
+        <div class="border-2 border-[#ECECEC] lg:max-w-96 rounded-xl p-6">
+          <div class="flex flex-col">
+            <div>
+              <h3 class="text-lg text-[#ffa500] pb-3">
+                Risk of Account Suspension?
+              </h3>
+              <img src="assets/tally-1.png" alt="" />
+            </div>
+            <div class="text-center">
+              <h5 class="text-lg text-[#4F4D4D]">
+                Amazon’s strict policies make selling stressful.
+              </h5>
+            </div>
+          </div>
+        </div>
+        <div class="border-2 border-[#ECECEC] lg:max-w-96 rounded-xl p-6">
+          <div class="flex flex-col">
+            <div>
+              <h3 class="text-lg text-[#ffa500] pb-3">
+                Wasting Time & Getting Stuck?
+              </h3>
+              <img src="assets/tally-1.png" alt="" />
+            </div>
+            <div class="text-center">
+              <h5 class="text-lg text-[#4F4D4D]">
+                Managing it all alone is overwhelming
+              </h5>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="text-center">
+        <button
+          class="btn w-60 bg-[#ffa500] rounded-full text-white border-b-3 border-t-0 border-black text-xs sm:text-sm md:text-base px-3 sm:px-4 py-1 sm:py-2"
+        >
+          Talk to an Expert
+        </button>
+      </div>
+    </section>
+    <!-- Win on Amazon black -->
+    <section class="scale-sell p-2 lg:py-20 bg-[#151515]">
+      <div class="flex justify-center">
+        <div
+          class="amazon-story flex flex-col justify-center items-center gap-4 sm:gap-6 text-center px-4 py-8"
+        >
+          <div class="flex items-center gap-2">
+            <img
+              src="https://www.vectorlogo.zone/logos/amazon/amazon-tile.svg"
+              alt=""
+              width="30px"
+            />
+            <p class="text-white">
+              Growth <span class="text-[#ffa500]">Business</span>
+            </p>
+          </div>
+          <div>
+            <h2
+              class="text-xl md:text-2xl lg:text-5xl font-bold pb-4 text-white"
+            >
+              How We Help You Win on Amazon
+              <span class="text-[#ffa500]">Amazon</span>
+            </h2>
+            <p class="text-lg text-[#FFFFFF]">
+              At FINTRIXX, we don’t guess—we use data-driven strategies to scale
+              your business.
+            </p>
+          </div>
+        </div>
+      </div>
+      <!-- Grid card -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-2 p-2 lg:p-12">
+        <div class="border-2 border-[#ECECEC] lg:max-w-96 rounded-xl p-6">
+          <div class="flex flex-col">
+            <div>
+              <h3 class="text-lg text-[#ffa500] pb-3">We Make You Stand Out</h3>
+              <img src="assets/tally-1.png" alt="" />
+            </div>
+            <div class="text-center">
+              <h5 class="text-lg text-[#FFFFFF]">
+                Targeted marketing to reach the right buyers.
+              </h5>
+            </div>
+          </div>
+        </div>
+        <div class="border-2 border-[#FFFFFF] lg:max-w-96 rounded-xl p-6">
+          <div class="flex flex-col">
+            <div>
+              <h3 class="text-lg text-[#ffa500] pb-3">We Fix Your Rankings</h3>
+              <img src="assets/tally-1.png" alt="" />
+            </div>
+            <div class="text-center">
+              <h5 class="text-lg text-[#FFFFFF]">
+                SEO, keywords & ads for visibility.
+              </h5>
+            </div>
+          </div>
+        </div>
+        <div class="border-2 border-[#FFFFFF] lg:max-w-96 rounded-xl p-6">
+          <div class="flex flex-col">
+            <div>
+              <h3 class="text-lg text-[#ffa500] pb-3">We Optimize Your Ads</h3>
+              <img src="assets/tally-1.png" alt="" />
+            </div>
+            <div class="text-center">
+              <h5 class="text-lg text-[#FFFFFF]">
+                No wasted budget—only high ROI advertising.
+              </h5>
+            </div>
+          </div>
+        </div>
+        <div class="border-2 border-[#FFFFFF] lg:max-w-96 rounded-xl p-6">
+          <div class="flex flex-col">
+            <div>
+              <h3 class="text-lg text-[#ffa500] pb-3">
+                We Manage Your Inventory
+              </h3>
+              <img src="assets/tally-1.png" alt="" />
+            </div>
+            <div class="text-center">
+              <h5 class="text-lg text-[#FFFFFF]">
+                So you never run out of stock or overstock.
+              </h5>
+            </div>
+          </div>
+        </div>
+        <div class="border-2 border-[#FFFFFF] lg:max-w-96 rounded-xl p-6">
+          <div class="flex flex-col">
+            <div>
+              <h3 class="text-lg text-[#ffa500] pb-3">
+                We Keep Your Account Safe
+              </h3>
+              <img src="assets/tally-1.png" alt="" />
+            </div>
+            <div class="text-center">
+              <h5 class="text-lg text-[#FFFFFF]">
+                Avoid suspensions, policy violations & account risks.
+              </h5>
+            </div>
+          </div>
+        </div>
+        <div class="border-2 border-[#FFFFFF] lg:max-w-96 rounded-xl p-6">
+          <div class="flex flex-col">
+            <div>
+              <h3 class="text-lg text-[#ffa500] pb-3">
+                We Scale Your Business
+              </h3>
+              <img src="assets/tally-1.png" alt="" />
+            </div>
+            <div class="text-center">
+              <h5 class="text-lg text-[#FFFFFF]">
+                Expansion, market entry & growth.
+              </h5>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="text-center">
+        <button
+          class="btn w-60 bg-[#ffa500] rounded-full text-white border-b-3 border-t-0 border-white text-sm px-3 sm:px-4 py-1 sm:py-2"
+        >
+          Talk to an Expert
+        </button>
+      </div>
+    </section>
+
+    <!-- Calendy -->
+
+    <section class="scale-sell p-2 lg:py-20">
+      <div class="flex justify-center">
+        <div
+          class="amazon-story flex flex-col justify-center items-center gap-4 sm:gap-6 text-center px-4 py-8"
+        >
+          <div class="flex items-center gap-2">
+            <img
+              src="https://www.vectorlogo.zone/logos/amazon/amazon-tile.svg"
+              alt=""
+              width="30px"
+            />
+            <p><span class="text-[#ffa500]">Contact</span> US</p>
+          </div>
+          <div>
+            <h2 class="text-xl md:text-2xl lg:text-4xl font-bold pb-4">
+              Let’s Scale Your
+              <span class="text-[#ffa500]">Business!</span>
+            </h2>
+            <p class="text-lg text-[#4F4D4D]">
+              FINTRIXX – Your Amazon Growth Partner
+            </p>
+          </div>
+        </div>
+      </div>
+      <!-- Calendly widget -->
+      <div
+        class="calendly-container flex flex-col justify-center items-center px-6"
+      >
+        <div
+          class="calendly-inline-widget"
+          data-url="https://calendly.com/nishatkh1582/30min?month=2026-03"
+          style="
+            min-width: 320px;
+            height: 700px;
+            max-width: 1200px;
+            width: 100%;
+          "
+        ></div>
+        <div class="flex flex-col lg:flex-row items-center gap-2 lg:gap-10">
+          <div class="flex items-center gap-2">
+            <img class="lg:w-7 w-2" src="assets/email_black.png" alt="" />
+            <p class="text-sm">nishatkh1582@gmail.com</p>
+          </div>
+          <div>
+            <p class="text-sm">
+              <span class="text-[#ffa500]">Note: </span>Have a question? Need a
+              strategy? We’re here to help.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Footer -->
+    <footer class="bg-[#151515]">
+      <div
+        class="footer-grid flex flex-wrap gap-6 items-center justify-center px-2 py-6  lg:py-30 lg:mx-30 lg:border-b-1 border-[#ECECEC]"
+      >
+        <div class="lg:flex-2">
+          <img src="assets/logo.png" alt="" />
+          <p class="text-md lg:text-2xl text-[#FFFFFF] pt-4">
+            FINTRIXX – Your Amazon Growth Partner Since 2016, we boost Amazon
+            <br />
+            success with expert SEO, PPC, and growth strategies.
+          </p>
+        </div>
+        <div class="flex gap-4">
+          <div>
+            <h3 class="text-md lg:text-2xl text-white foont-semi-bold">Home</h3>
+            <ul>
+              <li class="text-sm lg:text-md text-[#FFFFFF]"><u>Home</u></li>
+              <li class="text-sm lg:text-md text-[#FFFFFF]">About</li>
+              <li class="text-sm lg:text-md text-[#FFFFFF]">Services</li>
+              <li class="text-sm lg:text-md text-[#FFFFFF]">Why choose Us</li>
+              <li class="text-sm lg:text-md text-[#FFFFFF]">Contact</li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="text-xl text-white foont-semi-bold pb-2">Contact</h3>
+            <ul class="flex items-center gap-2">
+              <img class="w-7" src="assets/email.png" alt="" />
+              <li class="text-sm text-[#FFFFFF]">
+                leadsbridgedemo@example.com
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div
+        class="flex items-center justify-between bg-[#151515] h-16 px-6 lg:px-30"
+      >
+        <h3 class="text-[#FFFFFF] text-sm">©2025 Copyright Amazon</h3>
+        <div class="">
+          <ul class="flex items-center gap-6">
+            <li class="text-sm text-[#FFFFFF]">Privacy Policy</li>
+            <li class="text-sm text-[#FFFFFF]">Terms & Condition</li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+    <script
+      type="text/javascript"
+      src="https://assets.calendly.com/assets/external/widget.js"
+      async
+    ></script>
+  </body>
 </html>
